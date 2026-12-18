@@ -11,7 +11,8 @@ Thunder Casino is a home game-room casino with 16 games: 7 slots plus roulette, 
 Get the newest build from **[Releases](../../releases/latest)**:
 
 - **Windows:** `ThunderCasino-<version>-test.exe`. Portable, no install: download it and run it. Windows may warn that the app isn't recognised, because it isn't code-signed yet: click **More info**, then **Run anyway**.
-- **Web / phone:** `ThunderCasino-web.zip`. Unzip it and open `index.html` in Chrome or Edge.
+- **Web (Windows / Mac / Linux PC):** `ThunderCasino-web.zip`. Unzip it and open `index.html` in Chrome or Edge.
+- **Phones and tablets:** the zip does not work there (the phone opens `index.html` on its own, without the games and art beside it). Phone testing needs a web link: ask for one.
 
 ## Reporting problems
 
