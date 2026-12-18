@@ -1,6 +1,6 @@
 # Thunder Casino: test builds
 
-Thunder Casino is a home game-room casino with 16 games: 7 slots plus roulette, Plinko, keno, two blackjack tables, baccarat, Three Card Poker, video poker and Texas Hold'em, all with painted art.
+Thunder Casino is a home game-room casino with 20 games: 7 slots plus roulette, Plinko, keno, two blackjack tables, baccarat, Three Card Poker, craps, a money wheel, scratch cards, bingo, video poker and Texas Hold'em, all with painted art.
 
 **For entertainment only. No real money is wagered, won or lost.** Play credits have no cash value.
 
