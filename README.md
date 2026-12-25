@@ -2,7 +2,7 @@
 
 *(Called Thunder Casino until version 0.9.16. Same game, same saves.)*
 
-Thunderhall Casino is a home game-room casino with 22 games: 8 slots (including Cherry 7s, a classic three-reel) plus roulette, Plinko, keno, two blackjack tables, baccarat, Three Card Poker, craps, a money wheel, scratch cards, bingo, video poker, Texas Hold'em and Five Card Draw, all with painted art.
+Thunderhall Casino is a home game-room casino with 24 games: 8 slots (including Cherry 7s, a classic three-reel) plus roulette, Plinko, keno, two blackjack tables, baccarat, Three Card Poker, craps, a money wheel, scratch cards, bingo, video poker, Texas Hold'em, Five Card Draw, Deuces Wild (seven-card draw or stud) and No Peek, all with painted art.
 
 **For entertainment only. No real money is wagered, won or lost.** Play credits have no cash value.
 
