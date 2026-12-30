@@ -4,6 +4,8 @@
 
 Thunderhall Casino is a home game-room casino with 24 games: 8 slots (including Cherry 7s, a classic three-reel) plus roulette, Plinko, keno, two blackjack tables, baccarat, Three Card Poker, craps, a money wheel, scratch cards, bingo, video poker, Texas Hold'em, Five Card Draw, Deuces Wild (seven-card draw or stud) and No Peek, all with painted art.
 
+It is built portrait-first (1080x1920) for home slot cabinets: a monitor turned on its side, touch screens, keyboard-style arcade buttons, an attract mode and a hidden operator menu (F10).
+
 **For entertainment only. No real money is wagered, won or lost.** Play credits have no cash value.
 
 <img src="lobby.png" width="360" alt="Thunderhall Casino lobby">
